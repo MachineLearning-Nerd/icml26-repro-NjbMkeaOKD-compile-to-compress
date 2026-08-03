@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "openreview_id": "NjbMkeaOKD",
+  "phase": "claim_1_source_cpu_feasibility_audit_complete_inconclusive",
+  "next_action": "independent_review_claim_1_source_audit_then_attempt_only_a_bounded_local_lean_compiler_fixture",
+  "active_run_ids": [],
+  "completed_milestones": [
+    "live_duplicate_gate",
+    "live_contract_saved",
+    "source_archive_and_pdf_pinned",
+    "claim_1_source_cpu_feasibility_audit"
+  ],
+  "failed_attempts": [],
+  "claim_attempt_counts": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "publication_allowed": false,
+  "compute_policy": "local CPU/local GTX 1050 only; no HF cpu-upgrade, Jobs, paid, or remote compute",
+  "selection_rationale": "Anchored five-claim contract and primary source are publicly available. Claim 1 admits a source-audited bounded compiler-message definition path; reported 8B/32B theorem-prover benchmarks are not presumed locally feasible.",
+  "github_repository": "PENDING",
+  "claim_1_outcome": {
+    "verdict": "inconclusive",
+    "scope": "Primary-source audit of the compiler-message/dimension-compressor framing. No trained theorem prover, PutnamBench, MiniF2F benchmark, or value-guided tree search has been executed.",
+    "evidence": [
+      "evidence/source/SHA256SUMS",
+      "outputs/claim1_source_audit/summary.json",
+      "outputs/claim1_source_audit/SHA256SUMS"
+    ]
+  }
+}

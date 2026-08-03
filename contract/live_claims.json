@@ -1,0 +1,33 @@
+{
+  "orid": "NjbMkeaOKD",
+  "submission_number": 9707,
+  "title": "Compile to Compress: Boosting Formal Theorem Provers by Compiler Outputs",
+  "area": "Deep Learning",
+  "subarea": "Large Language Models",
+  "openreview": "https://openreview.net/forum?id=NjbMkeaOKD",
+  "arxiv": "2604.18587",
+  "claims": [
+    {
+      "text": "The compiler-based learning-to-refine framework treats Lean compiler messages as a lower-dimensional 'dimension compressor' relative to the space of formal proofs (Section 3).",
+      "status": "unverified"
+    },
+    {
+      "text": "Goedel-32B (built on Goedel-Prover-V2-32B) solves 110 PutnamBench problems with a budget of 256, exceeding the original Goedel-Prover-V2 (86 problems) and Ax-Prover (91 problems) (Table 4).",
+      "status": "unverified"
+    },
+    {
+      "text": "Kimina-8B (built on Kimina-Prover-Distill-8B) solves 25 PutnamBench problems with a budget of 256, ranking first among ~8B-parameter models (Table 4).",
+      "status": "unverified"
+    },
+    {
+      "text": "Value-guided tree search improves MiniF2F-test accuracy to 81.97%, a 4.51-point gain over BFS-only search (77.46%) and outperforming random tree search (81.15%) (Table 3, Section 5.3).",
+      "status": "unverified"
+    },
+    {
+      "text": "Error-type analysis shows refinement correction probability varies sharply by failure type, with 'failed to synthesize' errors corrected 4.04% of the time versus near-0% for 'linarith failed' errors (Table 7).",
+      "status": "unverified"
+    }
+  ],
+  "claim_count": 5,
+  "max_points": 10
+}

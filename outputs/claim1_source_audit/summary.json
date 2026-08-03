@@ -1,0 +1,10 @@
+{
+  "claim": 1,
+  "verdict": "inconclusive",
+  "source_audit": {
+    "source": "arXiv:2604.18587",
+    "method": "Compiler outputs are described as refinement feedback for formal proof search; this audit does not empirically establish a lower-dimensional representation or any benchmark gains.",
+    "local_feasibility": "A bounded Lean/compiler-message fixture may be CPU feasible, but literal Goedel-32B/Kimina-8B/PutnamBench/MiniF2F benchmark reproduction requires unavailable models and benchmark infrastructure."
+  },
+  "scope_limit": "No theorem-prover model or benchmark executed."
+}
