@@ -1,0 +1,1 @@
+Pre-execution deterministic fixture: use two fixed compiler messages, normalize tactic identifiers, compare source-line alignment for insertion vs append. Primary metric is count of diagnostics retaining a line association.

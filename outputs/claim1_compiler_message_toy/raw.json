@@ -1,0 +1,37 @@
+{
+  "program": [
+    "theorem demo : 2 + 2 = 4 := by",
+    "  rw [show 2 + 2 = 4 by norm_num]",
+    "  norm_num"
+  ],
+  "messages": [
+    {
+      "line": 2,
+      "text": "tactic 'rewrite' failed, did not find instance of the pattern in the target expression"
+    },
+    {
+      "line": 3,
+      "text": "linarith failed to find a contradiction"
+    }
+  ],
+  "inserted": [
+    "theorem demo : 2 + 2 = 4 := by",
+    "  rw [show 2 + 2 = 4 by norm_num]",
+    "<error>",
+    "tactic 'id' failed, did not find instance of the pattern in the target expression",
+    "</error>",
+    "  norm_num",
+    "<error>",
+    "linarith failed to find a contradiction",
+    "</error>"
+  ],
+  "appended": [
+    "theorem demo : 2 + 2 = 4 := by",
+    "  rw [show 2 + 2 = 4 by norm_num]",
+    "  norm_num",
+    "<error>",
+    "tactic 'id' failed, did not find instance of the pattern in the target expression",
+    "linarith failed to find a contradiction",
+    "</error>"
+  ]
+}

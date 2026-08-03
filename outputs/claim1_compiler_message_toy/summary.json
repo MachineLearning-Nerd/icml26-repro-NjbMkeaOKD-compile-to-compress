@@ -1,0 +1,10 @@
+{
+  "fixture": "bounded compiler-message insertion toy",
+  "message_count": 2,
+  "localized_messages_with_line_alignment": 2,
+  "appended_messages_with_line_alignment": 0,
+  "inserted_token_count": 44,
+  "appended_token_count": 42,
+  "verdict": "toy",
+  "scope": "Tests source Appendix insertion boundary tokens and line alignment only; not learned compression, prover quality, or benchmark evidence."
+}
