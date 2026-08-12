@@ -22,7 +22,7 @@
   "publication_allowed": false,
   "compute_policy": "local CPU/local GTX 1050 only; no HF cpu-upgrade, Jobs, paid, or remote compute",
   "selection_rationale": "Anchored five-claim contract and primary source are publicly available. Claim 1 admits a source-audited bounded compiler-message definition path; reported 8B/32B theorem-prover benchmarks are not presumed locally feasible.",
-  "github_repository": "PENDING",
+  "github_repository": "https://github.com/MachineLearning-Nerd/icml26-compile-to-compress",
   "claim_1_outcome": {
     "verdict": "toy",
     "scope": "Deterministic bounded source-Appendix compiler-message insertion/append comparison measuring source-line alignment; not learned dimension compression, theorem proving, or benchmark evidence.",
