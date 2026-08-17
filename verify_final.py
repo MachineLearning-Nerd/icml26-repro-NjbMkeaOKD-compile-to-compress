@@ -192,7 +192,7 @@ check_checksum_file("outputs/claim1_compiler_message_toy/SHA256SUMS")
 check_checksum_file("outputs/claim1_source_audit/SHA256SUMS")
 check_sha(
     ROOT / "evidence/source/arxiv-2604.18587-source.tar.gz",
-    "abb7b8f94ad667071ea8a78a6a497e5eb3c57a494bfbbd21ea80df92f90cb6a2e",
+    "abb7b8f94ad667071ea8a78a6a497e5eb3c57a494bfbbd21a80df92f90cb6a2e",
 )
 check_sha(
     ROOT / "evidence/source/arxiv-2604.18587.pdf",

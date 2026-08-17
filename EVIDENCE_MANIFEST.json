@@ -44,7 +44,7 @@
     },
     {
       "path": "SOURCE_AUDIT.md",
-      "sha256": "57870a5987dfc58f26afc29e385575fa6a00756977e53b34ef1ccb245341d055"
+      "sha256": "ae03e09244195f19aa18fad37ede42b190da1ea2fdfb213cad43ce4d6e1211cf"
     },
     {
       "path": "STATUS.md",
@@ -68,7 +68,7 @@
     },
     {
       "path": "evidence/source/arxiv-2604.18587-source.tar.gz",
-      "sha256": "abb7b8f94ad667071ea8a78a6a497e5eb3c57a494bfbbd21ea80df92f90cb6a2e"
+      "sha256": "abb7b8f94ad667071ea8a78a6a497e5eb3c57a494bfbbd21a80df92f90cb6a2e"
     },
     {
       "path": "evidence/source/arxiv-2604.18587.pdf",
@@ -112,7 +112,7 @@
     },
     {
       "path": "verify_final.py",
-      "sha256": "f263aa4586de7e918369fdbaf3e3a90eb8952e04ebc095f45381bffa05c44227"
+      "sha256": "955c27d702b577806a5325419e90b1aaa88b15a58bbecf0f4a1eb583d756e400"
     }
   ]
 }

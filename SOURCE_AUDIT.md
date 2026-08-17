@@ -5,7 +5,7 @@
 | Artifact | SHA-256 | Scope |
 | --- | --- | --- |
 | evidence/source/arxiv-2604.18587.pdf | 4a61527c2b583532987e7c1cff9e349df39dbbd35f9a5c548f515b2d8ae1fc8e | Pinned paper PDF |
-| evidence/source/arxiv-2604.18587-source.tar.gz | abb7b8f94ad667071ea8a78a6a497e5eb3c57a494bfbbd21ea80df92f90cb6a2e | Pinned arXiv source archive |
+| evidence/source/arxiv-2604.18587-source.tar.gz | abb7b8f94ad667071ea8a78a6a497e5eb3c57a494bfbbd21a80df92f90cb6a2e | Pinned arXiv source archive |
 
 The archive contains 24 regular source members and 3 directory entries. Its 00README.json records TeX Live 2025 and pdflatex as the paper build metadata. No archive member is executable, and the archive contains paper source, styles, bibliography, and figures rather than a theorem-prover implementation or experiment runner.
 
