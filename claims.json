@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "repository": "MachineLearning-Nerd/icml26-compile-to-compress",
+  "former_repository": "MachineLearning-Nerd/icml26-repro-NjbMkeaOKD-compile-to-compress",
+  "paper": {
+    "title": "Compile to Compress: Boosting Formal Theorem Provers by Compiler Outputs",
+    "authors": [
+      "Guchan Li",
+      "Rui Tian",
+      "Hongning Wang"
+    ],
+    "arxiv": "2604.18587v1",
+    "openreview": "NjbMkeaOKD",
+    "url": "https://arxiv.org/abs/2604.18587"
+  },
+  "overall_verdict": "INCONCLUSIVE_SCOPED_TO_SOURCE_AND_BOUNDED_TOY",
+  "publication_allowed": false,
+  "branches": [
+    "main"
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "status": "toy_source_audit",
+      "paper_claim": "Lean compiler output acts as a lower-dimensional dimension compressor for formal-proof search.",
+      "paper_production": "Normalize compiler diagnostics from failed proofs across benchmarks, aggregate recurring categories, and train refinement conditioned on line-aware diagnostics.",
+      "local_evidence": [
+        "outputs/claim1_source_audit/summary.json",
+        "outputs/claim1_compiler_message_toy/summary.json",
+        "outputs/claim1_compiler_message_toy/raw.json",
+        "outputs/claim1_compiler_message_toy/PROTOCOL.md"
+      ],
+      "limitation": "The fixture has two fixed messages and no learned model, Lean run, or benchmark distribution."
+    },
+    {
+      "id": "C2",
+      "status": "unverified",
+      "paper_claim": "Goedel-Value solves 110 PutnamBench problems at budget 256.",
+      "paper_production": "Train cold-start refinement data, run expert iteration, train a value function from trajectory preferences, and count Lean-verified PutnamBench solutions under value-guided search.",
+      "local_evidence": [
+        "SOURCE_AUDIT.md",
+        "CLAIM_EVIDENCE.md"
+      ],
+      "limitation": "No model, data, Lean environment, proof traces, or benchmark result artifact is present."
+    },
+    {
+      "id": "C3",
+      "status": "unverified",
+      "paper_claim": "Kimina-Value solves 25 PutnamBench problems at budget 256.",
+      "paper_production": "Apply the refinement and value-guided search pipeline to Kimina-Prover-Distill-8B and count Lean-verified solutions.",
+      "local_evidence": [
+        "SOURCE_AUDIT.md",
+        "CLAIM_EVIDENCE.md"
+      ],
+      "limitation": "No Kimina checkpoint, data, Lean run, proof trace, or independent count is present."
+    },
+    {
+      "id": "C4",
+      "status": "unverified",
+      "paper_claim": "Value-guided tree search reaches 81.97% MiniF2F-test accuracy.",
+      "paper_production": "Compare BFS, DFS, random tree search, and value-guided tree search at sampling budget 64 and aggregate Lean-verified solved problems.",
+      "local_evidence": [
+        "SOURCE_AUDIT.md",
+        "CLAIM_EVIDENCE.md"
+      ],
+      "limitation": "No MiniF2F split, search trace, Lean verification log, or accuracy aggregation is present."
+    },
+    {
+      "id": "C5",
+      "status": "unverified",
+      "paper_claim": "Correction probability varies by normalized compiler error type.",
+      "paper_production": "Group held-out Goedel-Expert error occurrences by normalized type and compute the fraction resolved by later verified refinements.",
+      "local_evidence": [
+        "SOURCE_AUDIT.md",
+        "CLAIM_EVIDENCE.md"
+      ],
+      "limitation": "No held-out error corpus or correction run is present."
+    }
+  ]
+}

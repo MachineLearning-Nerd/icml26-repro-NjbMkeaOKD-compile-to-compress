@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "repository": "MachineLearning-Nerd/icml26-compile-to-compress",
+  "excluded": [
+    "AUTONOMOUS_STATE.json",
+    "EVIDENCE_MANIFEST.json"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "e99b7add8e9698ee6c0c85abb6ded84d183c2099f5f5d752ab54ed47f8e70b4d"
+    },
+    {
+      "path": ".trackio/logbook/pages/claim-1-compiler-message-toy/page.md",
+      "sha256": "7878f3104f963b33db61d11d58f67adc4f55b279db74ebd8be8fa91aa76e5b5c"
+    },
+    {
+      "path": "AUTHOR_THANK_YOU.md",
+      "sha256": "aebed9c54715d2f7180da5e1e02e21c673f83c5f08b4297a1f4a93b4d21bf477"
+    },
+    {
+      "path": "BRANCH_AUDIT.md",
+      "sha256": "37e1d5d50446aca54c326612cfebea1807bb324ca94feac7620ef8946b384b83"
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "5857497ca6aa1dd2615cd822518568213bf09836efe972e8d41aaa868ce2b8b6"
+    },
+    {
+      "path": "CLAIM_EVIDENCE.md",
+      "sha256": "8e050efd7cd13d55c97c8ffbb7fec450b182d4848e2670991b122d8bdc801f9b"
+    },
+    {
+      "path": "ENVIRONMENT.md",
+      "sha256": "bdaf3bebab23c2f6fd4bb83d9c6f59e2b5aab685cb9c0f5f7cfc68637235b5ef"
+    },
+    {
+      "path": "README.md",
+      "sha256": "cdae23759c6a114fca46fa24f106248d1991fb1938d00566adaeb23ae5bad10a"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "03f15aac3c6ba303d53b651f042fc968c2e972097a6cb5e4d97a9d428dfe9fc4"
+    },
+    {
+      "path": "SOURCE_AUDIT.md",
+      "sha256": "57870a5987dfc58f26afc29e385575fa6a00756977e53b34ef1ccb245341d055"
+    },
+    {
+      "path": "STATUS.md",
+      "sha256": "af57fd74406cf06f80430ca46de878de7cf81dec810627d408499d87539bd689"
+    },
+    {
+      "path": "branch-audit.md",
+      "sha256": "8275464d613c9af9276f5ac6beb34ab8ebfcaf45c21612b33532d896ff813f7a"
+    },
+    {
+      "path": "claims.json",
+      "sha256": "49438b1116da336613b33397d3c890e304152e9debab889450a156a12b60d58a"
+    },
+    {
+      "path": "contract/live_claims.json",
+      "sha256": "e261392a939a3b94765e647082c62d27734a9a7c72571585f9410166a776e4a9"
+    },
+    {
+      "path": "evidence/source/SHA256SUMS",
+      "sha256": "292b72c9981ceee6b7ad7c10e2ba455ac99e6fe97f62884f397e403c009b5e61"
+    },
+    {
+      "path": "evidence/source/arxiv-2604.18587-source.tar.gz",
+      "sha256": "abb7b8f94ad667071ea8a78a6a497e5eb3c57a494bfbbd21ea80df92f90cb6a2e"
+    },
+    {
+      "path": "evidence/source/arxiv-2604.18587.pdf",
+      "sha256": "4a61527c2b583532987e7c1cff9e349df39dbbd35f9a5c548f515b2d8ae1fc8e"
+    },
+    {
+      "path": "outputs/claim1_compiler_message_toy/PROTOCOL.md",
+      "sha256": "fd1eebbe1afa1dff3a6d715b7159ac7964d38838f8a6800be52bd260eae6822f"
+    },
+    {
+      "path": "outputs/claim1_compiler_message_toy/SHA256SUMS",
+      "sha256": "30efbc341fefe16f5c25deb982f91c94956809e6e28b44b4963a2d680da5345a"
+    },
+    {
+      "path": "outputs/claim1_compiler_message_toy/raw.json",
+      "sha256": "95557b7cb300cc66f072e2a1c8eef6300797bd2e99b2b06e77f3a6a6803816a6"
+    },
+    {
+      "path": "outputs/claim1_compiler_message_toy/summary.json",
+      "sha256": "3c90cd6a078c9a732c299da1433630f2cae9af513684e7dd0282da19b32bb0b8"
+    },
+    {
+      "path": "outputs/claim1_source_audit/SHA256SUMS",
+      "sha256": "a13d2f7827d87e8e5ed6a26460bbb5938b95dbaf35e83b3788973455feac9b75"
+    },
+    {
+      "path": "outputs/claim1_source_audit/summary.json",
+      "sha256": "21a98ddd482dc05a45d34d5ae9099afc23f90359463fbd404527fd5064142e3c"
+    },
+    {
+      "path": "src/claim1_compiler_message_toy.py",
+      "sha256": "031618d2433e7137e3be6875586abec4133bc60cf15390361797b84c5e44eec8"
+    },
+    {
+      "path": "tests/test_claim1_compiler_message_toy.py",
+      "sha256": "171d9c8385fadb355ef741a9d14547100f1fde056432428a0ebda859540f6651"
+    },
+    {
+      "path": "tests/test_contract.py",
+      "sha256": "0e643857ce529b96ff0e6edcb386cdd98069e2fe4537bab4dfb3f9aaa557c67c"
+    },
+    {
+      "path": "verify_final.py",
+      "sha256": "f263aa4586de7e918369fdbaf3e3a90eb8952e04ebc095f45381bffa05c44227"
+    }
+  ]
+}

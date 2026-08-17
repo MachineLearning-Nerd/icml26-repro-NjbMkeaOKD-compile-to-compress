@@ -1,10 +1,12 @@
-# Compile to Compress: Source-Pinned Reproduction Audit
+# Compile to Compress: ICML 2026 Reproduction Audit
 
 This repository tracks a source-pinned, claim-by-claim audit of:
 
 > **Compile to Compress: Boosting Formal Theorem Provers by Compiler Outputs**
 
 The repository is intentionally evidence-first. It contains a deterministic compiler-message insertion toy and a source audit; it does **not** contain the paper's Lean prover models, training pipeline, or benchmark runs.
+
+The repository has the standardized name `icml26-compile-to-compress`; its former name was `icml26-repro-NjbMkeaOKD-compile-to-compress`. The complete audit record is in `CLAIM_EVIDENCE.md`, `SOURCE_AUDIT.md`, `REPORT.md`, and `BRANCH_AUDIT.md`.
 
 | Resource | Link |
 | --- | --- |
@@ -15,11 +17,11 @@ The repository is intentionally evidence-first. It contains a deterministic comp
 
 ## Current status
 
-**Overall result: inconclusive.** The completed work audits the paper's compiler-feedback framing and runs one bounded fixture for source-line-aware error insertion. It does not establish learned dimensional compression, theorem-prover quality, or any reported benchmark number.
+**Overall result: inconclusive, scoped to a source audit and bounded toy.** The completed work audits the paper's compiler-feedback framing and runs one bounded fixture for source-line-aware error insertion. It does not establish learned dimensional compression, theorem-prover quality, or any reported benchmark number.
 
 The current compute policy allows local CPU and a local GTX 1050 only. It does not allow Hugging Face upgrades, remote compute, paid compute, or jobs. The machine-readable state records this as `publication_allowed: false`.
 
-The next repository action is an independent review of the compiler-message toy against the paper's literal dimension-compressor claim.
+The dossier is published and verified. `publication_allowed` is false. A future full reproduction would require the missing Lean, model, dataset, training, and benchmark layers documented in `ENVIRONMENT.md`.
 
 ## What the paper does
 
@@ -51,16 +53,26 @@ The paper evaluates Kimina-8B and Goedel-32B-style provers on MiniF2F, ProofNet,
 | `outputs/claim1_compiler_message_toy/SHA256SUMS` | Checksums for the toy artifacts |
 | `src/claim1_compiler_message_toy.py` | Deterministic compiler-message insertion toy |
 | `tests/` | Minimal contract and toy checks |
+| `CLAIM_EVIDENCE.md` | Claim-to-evidence ledger and production paths |
+| `SOURCE_AUDIT.md` | Pinned source hashes and source-location audit |
+| `ENVIRONMENT.md` | Compute policy and paper-scale reproduction boundary |
+| `REPORT.md` | Final scoped verdict and limitations |
+| `CITATION.cff` | Machine-readable citation for the paper |
+| `AUTHOR_THANK_YOU.md` | Thank-you note to the paper authors |
+| `BRANCH_AUDIT.md` | Public/local branch and commit-attribution audit |
+| `claims.json` | Machine-readable claim statuses |
+| `EVIDENCE_MANIFEST.json` | Hash manifest for the published audit state |
+| `verify_final.py` | Fail-closed local and fresh-clone verifier |
 
 The toy compares two fixed compiler messages inserted after their source lines against the same messages appended as one block. It measures line association and token counts; it is not a learned compressor or a prover.
 
 ## Branch inventory
 
-Only one branch currently exists:
+Only one branch is retained publicly and locally:
 
 | Branch | Purpose | Current state |
 | --- | --- | --- |
-| `main` | Source-pinned Compile to Compress reproduction audit | Contains the pinned paper artifacts, five-claim contract, source audit, and bounded compiler-message toy |
+| `main` | Source-pinned Compile to Compress reproduction audit | Contains the pinned paper artifacts, five-claim contract, standardized dossier, and bounded compiler-message toy |
 
 There are no feature, experiment, or results branches at the time of this audit. The branch name is already clean; no `orx`-style rename is needed.
 
@@ -84,7 +96,7 @@ It is important to distinguish three statements:
 2. **Source-audited:** the paper source or a repository artifact has been pinned and inspected.
 3. **Reproduced here:** this repository independently ran the relevant experiment and stored verifiable output.
 
-This repository supports the second category and one deliberately bounded piece of the third. It does not support the paper-level theorem-prover or benchmark claims.
+This repository supports the second category and one deliberately bounded piece of the third. It does not support the paper-level theorem-prover or benchmark claims. `REPORT.md` records the final decision and `CLAIM_EVIDENCE.md` gives the claim-by-claim boundary.
 
 ```text
 verdict: inconclusive
@@ -99,6 +111,7 @@ benchmark executed: no
 From the repository root:
 
 ```bash
+python3 verify_final.py
 python3 src/claim1_compiler_message_toy.py
 python3 -m pytest -q tests/test_contract.py tests/test_claim1_compiler_message_toy.py  # if pytest is installed
 shasum -a 256 evidence/source/arxiv-2604.18587.pdf

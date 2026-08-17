@@ -1,15 +1,19 @@
 {
   "schema_version": 1,
   "openreview_id": "NjbMkeaOKD",
-  "phase": "claim_1_attempt_2_bounded_compiler_message_fixture_complete_toy",
-  "next_action": "independent_review_claim_1_toy_against_literal_dimension_compressor_claim",
+  "phase": "published_and_verified",
+  "next_action": "select_next_icml_repository",
   "active_run_ids": [],
   "completed_milestones": [
     "live_duplicate_gate",
     "live_contract_saved",
     "source_archive_and_pdf_pinned",
     "claim_1_source_cpu_feasibility_audit",
-    "claim_1_attempt_2_bounded_compiler_message_insertion_fixture"
+    "claim_1_attempt_2_bounded_compiler_message_insertion_fixture",
+    "repository_and_branch_normalization",
+    "standardized_dossier_published",
+    "dossier_manifest_and_final_verifier",
+    "fresh_clone_verification"
   ],
   "failed_attempts": [],
   "claim_attempt_counts": {
@@ -23,6 +27,18 @@
   "compute_policy": "local CPU/local GTX 1050 only; no HF cpu-upgrade, Jobs, paid, or remote compute",
   "selection_rationale": "Anchored five-claim contract and primary source are publicly available. Claim 1 admits a source-audited bounded compiler-message definition path; reported 8B/32B theorem-prover benchmarks are not presumed locally feasible.",
   "github_repository": "https://github.com/MachineLearning-Nerd/icml26-compile-to-compress",
+  "former_github_repository": "https://github.com/MachineLearning-Nerd/icml26-repro-NjbMkeaOKD-compile-to-compress",
+  "overall_verdict": "INCONCLUSIVE_SCOPED_TO_SOURCE_AND_BOUNDED_TOY",
+  "branch_set": [
+    "main"
+  ],
+  "claim_statuses": {
+    "C1": "toy_source_audit",
+    "C2": "unverified",
+    "C3": "unverified",
+    "C4": "unverified",
+    "C5": "unverified"
+  },
   "claim_1_outcome": {
     "verdict": "toy",
     "scope": "Deterministic bounded source-Appendix compiler-message insertion/append comparison measuring source-line alignment; not learned dimension compression, theorem proving, or benchmark evidence.",
@@ -33,6 +49,6 @@
       "outputs/claim1_compiler_message_toy/SHA256SUMS"
     ]
   },
-  "last_checkpoint": "2026-08-03T22:35:00Z",
-  "last_known_git_commit": "d4255b44af9932b5cde9beff541854ed3d0ec3d6"
+  "last_checkpoint": "2026-08-17T02:41:37Z",
+  "last_known_git_commit": "4a1051f0eaa4e5f6ecbd128739d633e06e41c578"
 }

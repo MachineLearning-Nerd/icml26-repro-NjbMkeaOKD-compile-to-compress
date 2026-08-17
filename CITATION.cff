@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this audit or the paper, please cite the original work."
+title: "Compile to Compress: Boosting Formal Theorem Provers by Compiler Outputs"
+type: article
+authors:
+  - family-names: Li
+    given-names: Guchan
+  - family-names: Tian
+    given-names: Rui
+  - family-names: Wang
+    given-names: Hongning
+year: 2026
+version: "arXiv:2604.18587v1"
+url: "https://arxiv.org/abs/2604.18587"
+repository-code: "https://github.com/MachineLearning-Nerd/icml26-compile-to-compress"
+abstract: "A paper describing compiler-conditioned refinement and tree search for formal theorem proving."
+preferred-citation:
+  type: article
+  title: "Compile to Compress: Boosting Formal Theorem Provers by Compiler Outputs"
+  authors:
+    - family-names: Li
+      given-names: Guchan
+    - family-names: Tian
+      given-names: Rui
+    - family-names: Wang
+      given-names: Hongning
+  year: 2026
+  journal: "arXiv"
+  volume: "2604.18587"
+  url: "https://arxiv.org/abs/2604.18587"
